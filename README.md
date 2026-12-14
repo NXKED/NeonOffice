@@ -20,6 +20,9 @@
 
 Every project is a room and every agent is a character. They type while editing, read while searching, flash when they need you and walk to the break room when they are done. You see all of it at a glance, without switching windows.
 
+
+To visualize the Claude Usage / Limits without the rooms [HERE](https://github.com/NXKED/NeonLimit)
+
 ## Features
 
 - **Live status:** see whether each agent is working, reading, waiting for you or done
